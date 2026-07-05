@@ -1,5 +1,3 @@
-### Architecture
-
 ### 1. Architecture Style
 
 * Microservices

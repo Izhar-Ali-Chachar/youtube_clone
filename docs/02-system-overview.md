@@ -1,11 +1,3 @@
-# System Overview
-
-Project: YouTube Clone Backend
-
-Version: 1.0
-
----
-
 # 1. Overview
 
 The YouTube Clone Backend is a distributed, event-driven microservice application responsible for handling video sharing, user management, media processing, search, recommendations, notifications, analytics, and streaming metadata.

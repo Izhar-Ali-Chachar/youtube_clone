@@ -1,4 +1,3 @@
-# YouTube Clone Backend
 ## Software Requirements Specification (SRS)
 
 **Project Name:** YouTube Clone Backend
