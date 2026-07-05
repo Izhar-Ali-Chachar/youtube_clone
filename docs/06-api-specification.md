@@ -1,13 +1,3 @@
-# API Specification
-
-Version: 1.0
-
-Base URL
-
-/api/v1
-
----
-
 # Authentication
 
 ## POST /auth/register
